@@ -1,0 +1,140 @@
+:root{
+  --sf-pro: "SF Pro", sans-serif;
+  --sf-pro-bold: "SF Pro bold", sans-serif;
+}
+
+
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Poppins";
+
+  src: url('./assets/fonts/Poppins-Medium.ttf')
+}
+@font-face {
+  font-family: "Poppins-bold";
+
+  src: url('./assets/fonts/Poppins-Bold.ttf')
+}
+@font-face {
+  font-family: Poppins;
+
+  src: url('./assets/fonts/Poppins-Medium.ttf')
+}
+
+@font-face {
+  font-family: "SF Pro";
+  src: url('./assets/fonts/SFPRODISPLAYREGULAR.OTF') format('opentype');
+}
+@font-face {
+  font-family: "SF Pro bold";
+  src: url('./assets/fonts/SFPRODISPLAYBOLD.OTF') format('opentype');
+}
+@theme {
+  --font-display: "Poppins", sans-serif;
+  /* --font-display--font-feature-settings: "cv02", "cv03", "cv04", "cv11"; 
+  --font-display--font-variation-settings: "opsz" 32;  */
+}
+.main-font {
+  font-family: 'Poppins', sans-serif;
+}
+.hero-bg {
+  background-image:linear-gradient(rgba(0, 0, 0, 0.406),rgba(0, 0, 0, 0.411)), url('./assets/imgs/cup.gif');
+  background-size: cover;
+  background-position: center;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.container{
+  max-width: 1440px;
+  width: 100%;
+  margin: auto;
+  padding: 0 2rem;
+}
+.champion{
+max-width: 293px;
+width: 100%;
+/* height: 413px; */
+background-color: #115625;
+border-radius: 15.824px;
+background:linear-gradient(#11562587,#11562587), url('./assets/imgs/champion-cup.jpg')  no-repeat  center;
+background-size: cover;
+
+}
+.runnerup{
+max-width: 293px;
+width: 100%;
+/* height: 413px; */
+background-color: #115625;
+border-radius: 15.824px;
+background:linear-gradient(#11562587,#11562587), url('./assets/imgs/runnerup.jpg')  no-repeat  center;
+background-size: cover;
+
+}
+.champion h1{
+  color: #FFF;
+text-align: center;
+/* font-family: Poppins; */
+font-size: clamp(1.75rem, 4vw, 3.16rem);
+
+font-style: normal;
+font-weight: 900;
+line-height: 189%; /* 95.702px */
+letter-spacing: -0.152px;
+}
+.champion h3{
+  color: #FAFAFA;
+text-align: center;
+/* font-family: Poppins; */
+font-size: clamp(1.25rem,3vw,2.25rem);
+font-style: normal;
+font-weight: 900;
+line-height: 150%; /* 54px */
+letter-spacing: -0.108px;
+}
+.champion p{
+  color: #FFF;
+text-align: center;
+/* font-family: Poppins; */
+font-size: 15.824px;
+font-style: normal;
+font-weight: 400;
+line-height: 150%; /* 23.736px */
+letter-spacing: -0.047px;
+}
+
+.countdown{
+  display: inline-flex;
+padding: 12px 13px;
+flex-direction: column;
+align-items: center;
+gap: 31.83px;
+border-radius: 24.252px;
+background: #E6FEED;
+margin: auto;
+}
+.countdown h1{
+  color: #137931;
+text-align: center;
+font-family: "SF Pro bold";
+font-size: 36.377px;
+font-style: normal;
+font-weight: 1000;
+line-height: 100%; /* 36.377px */
+letter-spacing: -0.109px;
+}
+.imgAndText{
+  margin-bottom: 80px;
+}
+
+.sponsor{
+  background: linear-gradient(#18943bd5,#18943bcb), url('./assets//imgs/fct.png') no-repeat ;
+
+}
